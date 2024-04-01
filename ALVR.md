@@ -41,6 +41,6 @@ Here's the documentation for setting up ALVR on Arch Linux along with the AMD dr
 
 Following these steps should set up ALVR and AMD drivers correctly on your Arch Linux system. Remember to consult the official documentation or community resources for any specific troubleshooting or configuration details.
 
-**** Credits
-[ALVR](https://github.com/alvr-org/ALVR)
-[ADB Forwarder ](https://github.com/alvr-org/ADBForwarder)
+*** Credits
+   - [ALVR](https://github.com/alvr-org/ALVR)
+   - [ADB Forwarder ](https://github.com/alvr-org/ADBForwarder)
