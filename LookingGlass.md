@@ -15,9 +15,11 @@
 
 4. **Launch Looking Glass:**
    - Find the Looking Glass application in your applications menu and launch it.
+   - [Documentation on how to setup Looking Glass on a KVM ](https://github.com/Deathraymind/GPU-Passthrough/wiki)
 
 5. **Configure KVM Host:**
    - Ensure your KVM host is configured properly to work with Looking Glass, including GPU passthrough and appropriate VM settings.
+
 
 6. **Start KVM Host:**
    - Boot up your KVM host, ensuring the guest VM using Looking Glass is also started.
