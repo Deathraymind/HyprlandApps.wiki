@@ -1,7 +1,7 @@
 Here's the documentation for setting up ALVR on Arch Linux along with the AMD driver fix:
 
-1. **Download ALVR:**
-   - Clone the ALVR repository or download the package onto your Arch Linux system.
+1. **Download ALVRApp:**
+   - Clone this repository repository or download the package onto your Arch Linux system.
 
 2. **Navigate to ALVR Directory:**
    - Change into the ALVR directory:
@@ -40,3 +40,7 @@ Here's the documentation for setting up ALVR on Arch Linux along with the AMD dr
    - Install SteamVR without compatibility layers.
 
 Following these steps should set up ALVR and AMD drivers correctly on your Arch Linux system. Remember to consult the official documentation or community resources for any specific troubleshooting or configuration details.
+
+**** Credits
+[ALVR](https://github.com/alvr-org/ALVR)
+[ADB Forwarder ](https://github.com/alvr-org/ADBForwarder)
